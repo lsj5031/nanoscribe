@@ -10,6 +10,14 @@ Drop in an audio file, record from your microphone, or send a Telegram voice mes
 
 ---
 
+## Install
+
+```bash
+docker compose -f compose.run.yml up -d
+```
+
+See [Option 2: Docker Compose](#option-2-docker-compose) for the full setup.
+
 ## What You Can Do
 
 - **Transcribe audio** — Upload WAV, MP3, M4A, OGG, and more. Batch upload multiple files at once.
