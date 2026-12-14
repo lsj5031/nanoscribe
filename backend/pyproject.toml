@@ -35,7 +35,7 @@ python-version = "3.10"
 [tool.ty.rules]
 # Docker-only packages (funasr, torch, speakerlab, modelscope, soundfile, torchaudio)
 # are not available in native CI — suppress import resolution errors globally.
-unresolved-import = "ignore"
+import-not-found = "ignore"
 # Inline ty:ignore comments needed in Docker may be unused in native CI (where
 # unresolved modules are treated as Unknown), so suppress the unused-warning.
 unused-ignore-comment = "ignore"
